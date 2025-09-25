@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="stylesheet" href="seleziona_moto.css"/>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Road Pulse</title>
+</head>
+<body>
+    <div class="container">
+        <div class="cont2">
+            <div class="cont3">
+                <label>seleziona la tua moto</label>
+            </div>
+            <div class="select-row">
+            <div class="modello">
+                <select id="marca" name="marca" required>
+                    <option value="" disabled selected>marca</option>
+                    <option value="sport">honda</option>
+                    <option value="cruiser">bmw</option>
+                    <option value="touring">ducati</option>
+                    <option value="standard">yamaha</option>
+                    <option value="dual-sport">suzuki</option>
+                </select>
+            </div>
+            <div class="marca">
+                <select id="modello" name="modello" required>
+                    <option value="" disabled selected>modello</option>
+                    <option value="r1">r1</option>
+                    <option value="r2">r2</option>
+                    <option value="r3">r3</option>
+                </select>
+            </div>
+            
+            <div class="percorso">
+                <select id="percorso" name="percorso" required>
+                    <option value="" disabled selected>percorso</option>
+                    <option value="urbano">urbano</option>
+                    <option value="extraurbano">extraurbano</option>
+                    <option value="autostrada">autostrada</option>
+                </select>
+            </div>
+            <button type="submit" class="confirm-btn">Conferma</button>
+        </div>
+        </div>
+    </div>
+</body>
+</html>

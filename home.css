@@ -1,0 +1,143 @@
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      position: relative;
+      z-index: 1;
+    }
+.background {
+  position: fixed; /* so it stays as you scroll */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(https://images.unsplash.com/photo-1508233620467-f79f1e317a05?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  z-index: -2;
+}
+
+.background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.55); /* the dark overlay */
+  z-index: -1;
+}
+.logo {
+      text-align: center; /* center the image horizontally */
+      margin-top: 20px;
+      ;
+    }
+.logo img {
+      width: 170px; /* adjust size as needed */
+      height: auto;
+      border-radius: 30px;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      grid-template-rows: auto auto auto auto;
+      gap: 6px;
+      max-width: 800px;
+      margin: auto;
+      margin-top: 20px;
+    }
+
+    .map {
+      grid-column: 1 / 3;
+      background: #ddd;
+      
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      height: 400px;
+      background-image: url(https://media.wired.com/photos/59269cd37034dc5f91bec0f1/3:2/w_1920,c_limit/GoogleMapTA.jpg);
+      background-size: cover;
+    }
+
+    .buttons {
+      grid-column: 1 / 2;
+      grid-row: 2;
+      display: flex;
+      gap: 10px;
+      width: 50%;
+      margin: 0;
+      padding: 0;
+    }
+
+    .buttons button {
+      height: 50px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 15px;
+      background-color: #864300; 
+      color: white;
+      font-weight: bold;
+      font-size: 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border: none;
+    }
+.icon {
+  margin-left: 8px;  /* space between text and icon */
+  font-size: 16px;
+  color: white;
+}
+.buttons button:hover {
+      background-color: #b36e00;
+      transform: translateY(-3px);
+}
+.info-distributore {
+      grid-column: 1 / 2;
+      grid-row: 4;
+      border-radius: 5px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      width: 96%;
+      height: auto;
+      margin: 0;
+      padding: 10px;
+      background-image: url(https://webguided.com/wp-content/uploads/Nearest-Gas-Stations-Listings-on-Google-Maps-Search.jpg);
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      color: white;
+ }
+
+.info-distributore button {
+      margin-top: 330px;
+      background: #864300;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      padding: 10px;
+      font-weight: bold;
+      cursor: pointer;
+}
+.info-distributore button:hover {
+      background-color: #b36e00;
+}
+
+.info-meteo {
+      grid-column: 2 / 3;
+      grid-row: 2 / 5;
+      background: url(https://www.meteoeradar.it/apps/images/it-IT/screenshotsWithoutDevice/main.png);
+      background-size: contain;
+      background-repeat: no-repeat;
+      background-position: center;
+      display: flex;
+      justify-content: center;
+      font-weight: bold;
+      width: 100%;
+      height: 500px;
+  
+}
